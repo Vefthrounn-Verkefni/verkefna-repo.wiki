@@ -18,3 +18,4 @@ Geta leitað, likað, posta, comment, saved/favorites, fundið vörur og sett þ
 **Business user:**
 Þeir geta promote-að sína eigin vörur og allt annað sem venjulegur user gerir. Hafa aðgang posta á síðu sem venjulegur user getur ekki.
 ***
+![Flow Chart](https://github.com/Vefthrounn-Verkefni/verkefna-repo/blob/main/Flow%20chart.drawio.png?raw=true)
