@@ -1,4 +1,4 @@
-## Lýsing á 
+## Lýsing á app/vef
 
 ***
 Markmið okkar er að gera app/vefsíðu sem gerir fólki kleift að skoða, finna og posta outfitum og fötum sem þau hafa áhuga á. Það verður hægt að velja sérstaka stíla sem þér líkar. Svo er hægt að læka, commenta og bæta í favourites á posta. Það mun vera algorithm sem finnur hvað þér líkar og setur það á main síðuna þína. Hægt er að velja what should I wear þar sem koma val kostir og algorithm sem kemur með hugmyndir. 
