@@ -4,6 +4,8 @@
 Markmið okkar er að gera app/vefsíðu sem gerir fólki kleift að skoða, finna og posta outfitum og fötum sem þau hafa áhuga á. Það verður hægt að velja sérstaka stíla sem þér líkar. Svo er hægt að læka, commenta og bæta í favourites á posta. Það mun vera algorithm sem finnur hvað þér líkar og setur það á main síðuna þína. Hægt er að velja what should I wear þar sem koma val kostir og algorithm sem kemur með hugmyndir. 
 ***
 
+## Missmunandi Notendur
+
 **Admin user:**
 Þeir ættu að geta gert venjulega usera af business user-um, eytt user-um,  bana og frosið fólk og eytt posts. Þeir eru hidden. Þeir einir geta breyta venjulegum yfir í business user. 
 
