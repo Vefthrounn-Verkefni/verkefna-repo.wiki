@@ -19,8 +19,5 @@ Geta leitað að öðrum Userum og hugmyndum að hverju skal klæðast, likað, 
 ## Flow Chart
 ![Flow Chart](https://github.com/Vefthrounn-Verkefni/verkefna-repo/blob/main/Flow%20chart.drawio%20(2).png?raw=true)
 
-## Wireframes
-![](https://github.com/Vefthrounn-Verkefni/verkefna-repo/blob/main/IMG_9644.jpg)
-![](https://github.com/Vefthrounn-Verkefni/verkefna-repo/blob/main/IMG_9645.jpg)
-![](https://github.com/Vefthrounn-Verkefni/verkefna-repo/blob/main/IMG_9646.jpg)
-![](https://github.com/Vefthrounn-Verkefni/verkefna-repo/blob/main/IMG_9647.jpg)
+## Wireframe
+![](https://github.com/Vefthrounn-Verkefni/verkefna-repo/blob/main/Wireframe.png)
