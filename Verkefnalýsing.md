@@ -14,7 +14,7 @@ Okkur fynnst vanta eitthvað app/vef sem maður getur skoðið föt frá alskona
 Þeir eiga að geta bana og frosið fólk og eytt posts. Þeir eru hidden.
 
 **Venjulegur user:**
-Geta leitað, likað, posta( upploada myndum og það sé forrit sem hreinsar myndina), comment, saved/favorites( geyma postinn til að sjá á siðunni sinni), fundið vörur og sett þeir saman í sitt outfit. Follow fólk 
+Geta leitað að öðrum Userum og hugmyndum að hverju skal klæðast, likað, posta( upploada myndum og það sé forrit sem hreinsar myndina), comment, saved/favorites( geyma postinn til að sjá á siðunni sinni), fundið vörur og sett þeir saman í sitt outfit. Follow fólk 
 
 ## Flow Chart
 ![Flow Chart](https://github.com/Vefthrounn-Verkefni/verkefna-repo/blob/main/Flow%20chart.drawio.png?raw=true)
