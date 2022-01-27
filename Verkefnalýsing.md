@@ -2,7 +2,7 @@
 
 ***
 Markmið okkar er að gera app/vefsíðu sem gerir fólki kleift að skoða, finna og posta outfitum og fötum sem þau hafa áhuga á. Það verður hægt að velja sérstaka stíla sem þér líkar. Svo er hægt að læka, commenta og bæta í favourites á posta. Það mun vera algorithm sem finnur hvað þér líkar og setur það á main síðuna þína. Hægt er að velja what should I wear þar sem koma val kostir og algorithm sem kemur með hugmyndir. 
-Okkur fynnst vanta eitthvað app/vef sem maður getur skoðið föt frá alskonar öðlum. Þar sem ekki er verið að selja manni heldur sem annað fólk fólk er búið að púsla saman og sama fatasmekk. 
+Okkur fynnst vanta eitthvað app/vef sem maður getur skoðið föt frá alskonar öðlum. Þar sem ekki er verið að selja manni heldur sem annað fólk  er búið að púsla saman og sama fatasmekk. 
 ***
 
 ## Missmunandi Notendur
