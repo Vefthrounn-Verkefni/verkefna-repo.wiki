@@ -17,7 +17,7 @@ Okkur fynnst vanta eitthvað app/vef sem maður getur skoðið föt frá alskona
 Geta leitað að öðrum Userum og hugmyndum að hverju skal klæðast, likað, posta( upploada myndum og það sé forrit sem hreinsar myndina), comment, saved/favorites( geyma postinn til að sjá á siðunni sinni), fundið vörur og sett þeir saman í sitt outfit. Follow fólk 
 
 ## Flow Chart
-![Flow Chart](https://github.com/Vefthrounn-Verkefni/verkefna-repo/blob/main/Flow%20chart.drawio%20(2).png?raw=true)
+![Flow Chart](https://github.com/Vefthrounn-Verkefni/verkefna-repo/blob/main/Verkefni_1-Gogn/Flow%20chart.drawio%20(2).png?raw=true)
 
 ## Wireframe
-![](https://github.com/Vefthrounn-Verkefni/verkefna-repo/blob/main/Wireframe.png)
+![Wireframe](https://github.com/Vefthrounn-Verkefni/verkefna-repo/blob/main/Verkefni_1-Gogn/Wireframe.png?raw=true)
